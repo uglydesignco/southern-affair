@@ -110,13 +110,13 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:
 .wave{line-height:0;margin:-1px 0;position:relative;z-index:1}
 .wave svg{display:block;width:100%;height:clamp(28px,5vw,64px)}
 /* gator lurking behind the green ripples */
-.wave.lurk{z-index:2}
-.wave.lurk svg{position:relative;z-index:2}
-.lurk-clip{position:absolute;left:0;right:0;bottom:0;height:300px;overflow:hidden;pointer-events:none;z-index:1}
+.wave.lurk{z-index:auto}
+.wave.lurk svg{position:relative;z-index:5}
+.lurk-clip{position:absolute;left:0;right:0;bottom:0;height:300px;overflow:hidden;pointer-events:none;z-index:4}
 .lurker{position:absolute;bottom:0;left:var(--x);width:clamp(84px,12vw,150px);margin-left:calc(clamp(84px,12vw,150px)/-2);transform:translate3d(0,110%,0);will-change:transform}
 .lurker img{display:block;width:100%;height:auto;transform-origin:50% 90%;animation:gbob 3.2s ease-in-out infinite}
 @keyframes gbob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2.5deg)}}
-.rings{position:absolute;left:var(--x);bottom:38%;width:0;height:0;z-index:3;pointer-events:none;opacity:0;transition:opacity .3s}
+.rings{position:absolute;left:var(--x);bottom:38%;width:0;height:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .3s}
 .rings i{position:absolute;left:-60px;top:-9px;width:120px;height:18px;border:2px solid rgba(246,238,221,.7);border-radius:50%;animation:ring 2.4s ease-out infinite;transform:scale(.3);opacity:0}
 .rings i:nth-child(2){animation-delay:.8s}.rings i:nth-child(3){animation-delay:1.6s}
 @keyframes ring{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1.25);opacity:0}}
