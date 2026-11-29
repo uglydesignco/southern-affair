@@ -227,6 +227,8 @@ form.inq label{display:grid;gap:6px;font-weight:600;font-size:14px;color:var(--m
 form.inq .full{grid-column:1/-1}
 form.inq input,form.inq select,form.inq textarea{font:16px var(--sans);padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
 form.inq textarea{min-height:110px;resize:vertical}
+form.inq input[type=date]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;box-sizing:border-box}
+form.inq input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.4em}
 form.inq input:focus,form.inq select:focus,form.inq textarea:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 3px rgba(29,70,48,.15)}
 form.inq .btn{justify-self:start}
 .thanks{grid-column:1/-1;display:none;background:#e6efe3;border-radius:12px;padding:14px 16px;color:var(--green);font-weight:600}
