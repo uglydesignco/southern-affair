@@ -183,6 +183,7 @@ section{position:relative}
 /* place */
 .place{min-height:min(100vh,920px);display:grid;align-items:end;color:#fff;overflow:hidden;padding:0}
 .place .bg{position:absolute;inset:-6% 0;background:url("images/dining-room.jpg") 50% 12%/cover;will-change:transform}
+@media(max-width:760px){.place .bg{background-position:10% 8%}}
 .place::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,10,0) 45%,rgba(20,15,10,.82) 82%)}
 .place .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,7vw,90px);padding-top:160px;width:100%}
 .place .h2{color:#fff;font-size:clamp(40px,6vw,76px);max-width:12em}
